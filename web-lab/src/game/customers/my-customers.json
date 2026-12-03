@@ -1,1 +1,162 @@
-[]
+[
+  {
+    "name": "開票熬夜族",
+    "intro": "盯開票到半夜，眼睛還是紅的",
+    "budget": 100,
+    "wants": ["招牌鍋貼", "紅茶"],
+    "hates": null,
+    "days": [1, 2, 3],
+    "count": 8,
+    "lines": {
+      "bought": "吃飽了，日子還是要過。",
+      "hated_on_menu": "今天的菜單我沒辦法。",
+      "not_on_menu": "沒招牌？今天真的諸事不順。",
+      "sold_out": "連鍋貼都搶輸，真不是我的週。",
+      "too_expensive": "心情不好，錢包也不想開。"
+    }
+  },
+  {
+    "name": "掃街志工阿姨",
+    "intro": "替候選人掃街三個月的志工",
+    "budget": 120,
+    "wants": ["韭菜鍋貼", "酸辣湯"],
+    "hates": "玉米鍋貼",
+    "days": [2, 4],
+    "count": 6,
+    "lines": {
+      "bought": "喝碗湯，腳終於不痠了。",
+      "hated_on_menu": "有玉米的？那我換一家。",
+      "not_on_menu": "沒韭菜的？白跑一趟了。",
+      "sold_out": "賣完了？早知道早點收攤。",
+      "too_expensive": "這價格，我要再想想。"
+    }
+  },
+  {
+    "name": "首投族大學生",
+    "intro": "第一次投票，支持的人沒選上",
+    "budget": 90,
+    "wants": ["玉米鍋貼", "豆漿"],
+    "hates": "韭菜鍋貼",
+    "days": [3, 5],
+    "count": 7,
+    "lines": {
+      "bought": "好吃，四年後再努力！",
+      "hated_on_menu": "有韭菜？我不太行，先走。",
+      "not_on_menu": "沒玉米的，跟我的票一樣落空。",
+      "sold_out": "賣完了，今天什麼都差一點。",
+      "too_expensive": "預算有限，下次再來支持。"
+    }
+  },
+  {
+    "name": "唱票志工學長",
+    "intro": "在投開票所幫忙唱票的大學生",
+    "budget": 95,
+    "wants": ["招牌鍋貼", "豆漿"],
+    "hates": null,
+    "days": [1, 4],
+    "count": 6,
+    "lines": {
+      "bought": "唱完票的肚子，終於填飽了。",
+      "hated_on_menu": "這菜單我今天吃不下。",
+      "not_on_menu": "沒招牌？今天什麼都沒中。",
+      "sold_out": "賣完了？票數跟鍋貼都不夠。",
+      "too_expensive": "志工沒薪水，這價格不行。"
+    }
+  },
+  {
+    "name": "競選總部會計",
+    "intro": "幫候選人算了半年帳的會計",
+    "budget": 110,
+    "wants": ["玉米鍋貼", "紅茶"],
+    "hates": "酸辣湯",
+    "days": [2, 5],
+    "count": 5,
+    "lines": {
+      "bought": "這筆帳，總算算得過來。",
+      "hated_on_menu": "有酸辣湯？太酸了，不想聞。",
+      "not_on_menu": "沒玉米的？預算表又白做了。",
+      "sold_out": "賣完了，今年什麼都慢一步。",
+      "too_expensive": "超出預算了，我得精打細算。"
+    }
+  },
+  {
+    "name": "舉旗大叔",
+    "intro": "在路口舉了一個月旗子的大叔",
+    "budget": 130,
+    "wants": ["韭菜鍋貼", "紅茶"],
+    "hates": null,
+    "days": [1, 3, 5],
+    "count": 7,
+    "lines": {
+      "bought": "手痠歸手痠，鍋貼還是香。",
+      "hated_on_menu": "這桌菜跟我不對盤，先走了。",
+      "not_on_menu": "沒韭菜？今天真不是我的日子。",
+      "sold_out": "賣完了？晚一步就差很多。",
+      "too_expensive": "旗子舉完，錢包也空了。"
+    }
+  },
+  {
+    "name": "政治系研究生",
+    "intro": "寫論文分析這次選情的研究生",
+    "budget": 90,
+    "wants": ["酸辣湯", "招牌鍋貼"],
+    "hates": "豆漿",
+    "days": [2, 3],
+    "count": 6,
+    "lines": {
+      "bought": "喝碗熱湯，論文繼續寫。",
+      "hated_on_menu": "有豆漿？我不太喝，下次吧。",
+      "not_on_menu": "沒酸辣湯？這數據不如預期。",
+      "sold_out": "賣完了，跟民調一樣出乎意料。",
+      "too_expensive": "研究生的預算，撐不起這價。"
+    }
+  },
+  {
+    "name": "退休助選阿伯",
+    "intro": "退休多年，每次選舉都熱心助選",
+    "budget": 150,
+    "wants": ["招牌鍋貼", "酸辣湯"],
+    "hates": "玉米鍋貼",
+    "days": [4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "吃飽了，下次再拚一次。",
+      "hated_on_menu": "有玉米的？我吃不習慣。",
+      "not_on_menu": "沒招牌？這店我得再想想。",
+      "sold_out": "賣完了？年輕人跑得真快。",
+      "too_expensive": "這價格，連我都嫌貴了。"
+    }
+  },
+  {
+    "name": "小額捐款媽媽",
+    "intro": "小額捐款支持，還帶著孩子",
+    "budget": 140,
+    "wants": ["玉米鍋貼", "豆漿"],
+    "hates": "韭菜鍋貼",
+    "days": [1, 4],
+    "count": 5,
+    "lines": {
+      "bought": "孩子吃飽了，我也放心了。",
+      "hated_on_menu": "有韭菜？孩子不吃，先走了。",
+      "not_on_menu": "沒玉米的？孩子會失望的。",
+      "sold_out": "賣完了？今天運氣真差。",
+      "too_expensive": "捐完款，這價格有點吃緊。"
+    }
+  },
+  {
+    "name": "開票直播主",
+    "intro": "直播開票到天亮的網路主播",
+    "budget": 120,
+    "wants": ["紅茶", "招牌鍋貼"],
+    "hates": null,
+    "days": [3],
+    "count": 6,
+    "lines": {
+      "bought": "紅茶續命，今晚繼續開台。",
+      "hated_on_menu": "這菜單不太上鏡，掰掰。",
+      "not_on_menu": "沒紅茶？我的提神來源沒了。",
+      "sold_out": "賣完了？聊天室也在哭。",
+      "too_expensive": "斗內不夠，這價格買不下。"
+    }
+  }
+]
